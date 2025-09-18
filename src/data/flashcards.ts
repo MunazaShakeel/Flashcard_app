@@ -1,0 +1,58 @@
+export const flashcardsData: Record<string, { question: string; answer: string }[]> = {
+  Verb: [
+    { question: "Run", answer: "To move quickly on foot" },
+    { question: "Eat", answer: "To consume food" },
+    { question: "Write", answer: "To form letters or words" },
+    { question: "Jump", answer: "To push off the ground" },
+    { question: "Speak", answer: "To say words aloud" },
+  ],
+  Noun: [
+    { question: "Book", answer: "A set of written pages" },
+    { question: "Car", answer: "A vehicle with four wheels" },
+    { question: "Tree", answer: "A tall plant with a trunk" },
+    { question: "House", answer: "A place where people live" },
+    { question: "Dog", answer: "A domestic animal" },
+  ],
+  Adjectives: [
+    { question: "Happy", answer: "Feeling or showing pleasure" },
+    { question: "Tall", answer: "Of more than average height" },
+    { question: "Cold", answer: "Low in temperature" },
+    { question: "Fast", answer: "Moving quickly" },
+    { question: "Bright", answer: "Giving a lot of light" },
+  ],
+  History: [
+    { question: "Who was the first US President?", answer: "George Washington" },
+    { question: "When was World War II?", answer: "1939–1945" },
+    { question: "Who built the pyramids?", answer: "The ancient Egyptians" },
+    { question: "When was Pakistan created?", answer: "1947" },
+    { question: "Who was Alexander the Great?", answer: "A Macedonian conqueror" },
+  ],
+  Web: [
+    { question: "What does HTML stand for?", answer: "HyperText Markup Language" },
+    { question: "What does CSS do?", answer: "It styles web pages" },
+    { question: "What is JavaScript?", answer: "A scripting language for web" },
+    { question: "What is React?", answer: "A JavaScript UI library" },
+    { question: "What is an API?", answer: "Interface for software communication" },
+  ],
+  Programming: [
+    { question: "What is a variable?", answer: "A storage for data" },
+    { question: "What is a loop?", answer: "A way to repeat code" },
+    { question: "What is an array?", answer: "A list of items" },
+    { question: "What is a function?", answer: "A block of reusable code" },
+    { question: "What is an IDE?", answer: "Tool to write programs" },
+  ],
+  Geography: [
+    { question: "What is the largest ocean?", answer: "The Pacific Ocean" },
+    { question: "Capital of France?", answer: "Paris" },
+    { question: "Tallest mountain?", answer: "Mount Everest" },
+    { question: "Largest desert?", answer: "Sahara Desert" },
+    { question: "Longest river?", answer: "The Nile" },
+  ],
+  Science: [
+    { question: "H2O is?", answer: "Water" },
+    { question: "Planet closest to sun?", answer: "Mercury" },
+    { question: "Force pulling us down?", answer: "Gravity" },
+    { question: "Speed of light?", answer: "299,792 km/s" },
+    { question: "Largest planet?", answer: "Jupiter" },
+  ],
+};
